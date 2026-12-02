@@ -26,9 +26,9 @@ sudo touch  /home/atanaka/homework/homework1.txt
 sudo chmod +r /home/atanaka/homework/homework1.txt
 sudo head -n 1 -- "/home/atanaka/homework/homework1.txt" | echo "My Answers" >> "/home/atanaka/homework/homework1.txt"
 
-echo "Successfully created and added homework.txt file"
+echo "Successfully created and added the homework.txt file"
 
-#creating a hard link from "homework1" in alee's directory to "homework1" in atanaka's directpry
+#creating a hard link from "homework1" in alee's directory to "homework1" in atanaka's directory
 
 sudo ln /home/atanaka/homework/homework1.txt /home/alee/homework/homework1.txt
 
