@@ -24,7 +24,7 @@ echo "Successfully created users and directories"
 
 sudo touch  /home/atanaka/homework/homework1.txt
 sudo chmod +r /home/atanaka/homework/homework1.txt
-sudo head -n 1 -- "homework1.txt" | echo "My Answers" >> "/home/atanaka/homework/homework1.txt"
+sudo head -n 1 -- "/home/atanaka/homework/homework1.txt" | echo "My Answers" >> "/home/atanaka/homework/homework1.txt"
 
 echo "Successfully created and added homework.txt file"
 
